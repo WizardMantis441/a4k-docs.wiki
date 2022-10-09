@@ -1,4 +1,4 @@
-# Modchart Get (Avg4K b11.2.3)
+# Modchart Get! (Currently on Avg4K b11.2.3)
 Create the modchart by going into the chart's folder, adding a folder called `mod`, and putting `mod.lua` in the folder.
 
 # Template
