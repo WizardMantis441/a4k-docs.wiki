@@ -15,3 +15,6 @@ end
 
 # Extra Info
 If you want a good source on how to learn lua, here's the [Official Lua Documentation](https://www.lua.org/manual) website.
+
+###### List of Contributors
+- burger gaming
