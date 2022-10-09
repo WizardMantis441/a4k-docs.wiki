@@ -1,5 +1,3 @@
-# Mods
-
 Mods are special effects you can enable in a modchart. You can adjust the intensity, speed, and easing of a mod.
 
 Below are the mods that you can currently use as of Average4k b11.2.3.
