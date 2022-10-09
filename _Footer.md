@@ -1,2 +1,1 @@
-Want something to be mentioned here? If you want me to add anything, ping me in `#avg4k-tester-general` with what you want.
-You'll also get added to the **List Of Contributors** on the bottom of the home page.
+Want something to be mentioned here? If you want me to add anything, either make a pull request or ping me in `#avg4k-tester-general` with what you want. You'll also get added to the **List Of Contributors** on the bottom of the home page.
