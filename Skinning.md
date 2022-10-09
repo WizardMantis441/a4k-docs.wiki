@@ -1,5 +1,3 @@
-# Skinning
-
 Skins visually change different aspects of the game, most notably the notes/receptors and the menu.
 
 Below is a basic tutorial on how to create a skin in Average4k as of update b11.2.3.
