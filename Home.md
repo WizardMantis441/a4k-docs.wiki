@@ -16,7 +16,9 @@ end
 # Extra Info
 If you want a good source on how to learn lua, here's the [Official Lua Documentation](https://www.lua.org/manual) website.
 
-For people who aren't currently beta testers, [wishlist the game!](https://store.steampowered.com/app/1828580/Average4k)
+For people who aren't currently beta testers, [wishlist the game](https://store.steampowered.com/app/1828580/Average4k)!
+
+Check out the current progress on the [Trello Page](https://trello.com/b/2CVDM9k9/average4k-trello)!
 
 # List of Contributors
 ```
