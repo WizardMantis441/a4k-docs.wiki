@@ -106,6 +106,9 @@ Same as `stealthOpacity`, but only affects the receptor of the column.
 
 # Current Global Stuff
 `config.downscroll` - The player setting for downscroll.
+
 `config.noteSize` - The player setting for note scaling.
+
 `setScrollSpeed(speed)` - Self explanatory.
+
 `setNoteSkin(skin)` - Changes the noteskin. Noteskins added to modcharts must be added in the folder the modchart is in.
