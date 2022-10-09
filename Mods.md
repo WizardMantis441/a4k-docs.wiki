@@ -104,3 +104,10 @@ Sets how white a column is.
 ### stealthReceptorOpacity
 
 Same as `stealthOpacity`, but only affects the receptor of the column.
+
+# Current Global Stuff
+- config.downscroll
+- config.noteSize
+- setScrollSpeed(speed)
+- setNoteSize(size)
+- (???) setNoteSkin(skin) // i swear this was a thing, it's not on the mod docs tho
