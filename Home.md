@@ -25,4 +25,5 @@ Join the [Discord server](https://discord.gg/kadedev) for better announcements f
 # List of Contributors
 ```
 Burger Gaming
+tylersfoot
 ```
