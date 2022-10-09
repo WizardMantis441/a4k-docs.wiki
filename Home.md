@@ -20,6 +20,8 @@ For people who aren't currently beta testers, [wishlist the game](https://store.
 
 Check out the current progress on the [Trello Page](https://trello.com/b/2CVDM9k9/average4k-trello)!
 
+Join the [Discord server](discord.gg/kadedev) for better announcements from Kade himself!
+
 # List of Contributors
 ```
 Burger Gaming
