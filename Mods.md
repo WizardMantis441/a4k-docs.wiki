@@ -18,6 +18,8 @@ These mods are activated using `activateMod(modName, beat, beatLength, easing, a
 
 `easing` - The ease function used to tween to the `amount`. For a list of easings, [use this link.](https://easings.net) Make sure this value is all lowercase.
 
+`amount` - The amount the value tweens to. The way this works varies between mods, so be careful.
+
 ## Column-Specific Mods
 These mods affect certain columns.
 
