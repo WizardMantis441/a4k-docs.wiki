@@ -22,7 +22,12 @@ Check out the current progress on the [Trello Page](https://trello.com/b/2CVDM9k
 
 Join the [Discord server](https://discord.gg/kadedev) for better announcements from Kade himself!
 
-# List of Contributors
+These are all the people who have worked on this document, helping by adding information.
+
+# Contributors
+If you want to become a contributor, either by making a code-sample you deem useful, or by adding information to the wiki, [make a pull request](https://github.com/WizardMantis441/a4k-docs/pulls)!
+
+## List of Contributors
 ```
 Burger Gaming
 tylersfoot
