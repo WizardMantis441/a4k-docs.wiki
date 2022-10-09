@@ -1,7 +1,8 @@
+# Mods
+
 Mods are special effects you can enable in a modchart. You can adjust the intensity, speed, and easing of a mod.
 
 Below are the mods that you can currently use as of Average4k b11.2.3.
-Most mods will have an example video. Note that these are not accurate to the gameplay in Average4k.
 
 ## Non-Column-Specific Mods
 These mods affect all columns in gameplay.
@@ -42,27 +43,27 @@ All mods will display their column-specific variant next to the name `like this`
 ### drunk `drunkCol`
 Affects the X-axis and waviness of the notes as they travel up.
 
-[Click here to see the example video.](https://craftedcart.gitlab.io/notitg_docs/_static/video/mod/Drunk.webm)
+[Click here to see the example video.](https://youtube.com/clip/UgkxmvWbWkBIFRbOgVq3JS0yC0U9sBreymjb)
 
 ### tipsy `tipsyCol`
 Affects the Y-axis. Columns move up and down.
 
-[Click here to see the example video.](https://craftedcart.gitlab.io/notitg_docs/_static/video/mod/Tipsy.webm)
+[Click here to see the example video.](https://youtube.com/clip/UgkxTOBNToeEdpwH3GML1eFJO9RmWvgTtk5O)
 
 ### aconfusion `confusion`
 Receptors and notes rotate. Unlike other mods, the amount is the angle the notes rotate to.
 
-[Click here to see the example video.](https://craftedcart.gitlab.io/notitg_docs/_static/video/mod/Confusion.webm)
+[Click here to see the example video.](https://youtube.com/clip/Ugkx6A_sA1wB0HW0l4ZDi_jOUH5uzaTiUzlj)
 
 ### wave `waveCol`
 Moves all notes in a wave-like action across the Y-axis. It is recommended that this should be used for slower scroll speeds.
 
-[Click here to see the example video.](https://craftedcart.gitlab.io/notitg_docs/_static/video/mod/Wave.webm)
+[Click here to see the example video.](https://youtube.com/clip/UgkxIk70XgmSFHyk2el4kYF4YaT63CcR9YYc)
 
 ### dizzy
 Rotates the notes depending on how far they are.
 
-[Click here to see the example video.](https://craftedcart.gitlab.io/notitg_docs/_static/video/mod/Dizzy.webm)
+[Click here to see the example video.](https://youtube.com/clip/UgkxAViqxdQ7xzepPiqg0UIQEGiF5fTe66f9)
 
 ### amovex `movex`
 
@@ -87,7 +88,7 @@ Reverses the column's scrollspeed.
 
 Stealth is a mod that has multiple properties that can be adjusted. 
 
-For an example of stealth, [click here.](https://craftedcart.gitlab.io/notitg_docs/_static/video/mod/Stealth.webm)
+For an example of stealth, [click here.](https://youtube.com/clip/UgkxhvAM_LQBjpMaDgr4dsCj-gXXY75cU05D)
 
 The following are:
 
@@ -104,8 +105,7 @@ Sets how white a column is.
 Same as `stealthOpacity`, but only affects the receptor of the column.
 
 # Current Global Stuff
-- config.downscroll
-- config.noteSize
-- setScrollSpeed(speed)
-- setNoteSize(size)
-- (???) setNoteSkin(skin) // i swear this was a thing, it's not on the mod docs tho
+`config.downscroll` - The player setting for downscroll.
+`config.noteSize` - The player setting for note scaling.
+`setScrollSpeed(speed)` - Self explanatory.
+`setNoteSkin(skin)` - Changes the noteskin. Noteskins added to modcharts must be added in the folder the modchart is in.
